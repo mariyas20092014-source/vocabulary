@@ -1,0 +1,77 @@
+{
+  "topic": "Body parts",
+  "words": [
+    {
+      "word": "arm",
+      "say": "arm",
+      "emoji": "🔢",
+      "img": "body_parts/arm.jpg"
+    },
+    {
+      "word": "body",
+      "say": "body",
+      "emoji": "🪆",
+      "img": "body_parts/body.jpg"
+    },
+    {
+      "word": "feet",
+      "say": "feet",
+      "emoji": "⚽",
+      "img": "body_parts/feet.jpg"
+    },
+    {
+      "word": "foot",
+      "say": "foot",
+      "emoji": "🌍",
+      "img": "body_parts/foot.jpg"
+    },
+    {
+      "word": "hand",
+      "say": "hand",
+      "emoji": "🎨",
+      "img": "body_parts/hand.jpg"
+    },
+    {
+      "word": "head",
+      "say": "head",
+      "emoji": "🏛️",
+      "img": "body_parts/head.jpg"
+    },
+    {
+      "word": "legs",
+      "say": "legs",
+      "emoji": "🎵",
+      "img": "body_parts/legs.jpg"
+    },
+    {
+      "word": "tail",
+      "say": "tail",
+      "emoji": "🔬",
+      "img": "body_parts/tail.jpg"
+    },
+    {
+      "word": "wing",
+      "say": "wing",
+      "emoji": "⭐",
+      "img": "body_parts/wing.jpg"
+    }
+  ],
+  "book": {
+    "fox": {
+      "x": 59,
+      "y": 82,
+      "s": 100,
+      "r": -2,
+      "mx": 63,
+      "my": 40
+    },
+    "owl": {
+      "x": 38,
+      "y": 79,
+      "s": 100,
+      "r": 3,
+      "mx": 41,
+      "my": 29
+    }
+  }
+}
