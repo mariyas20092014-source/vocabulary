@@ -1,0 +1,65 @@
+{
+  "topic": "holidays",
+  "words": [
+    {
+      "word": "flowers",
+      "say": "flowers",
+      "emoji": "🔢",
+      "img": "holidays/flowers.jpg"
+    },
+    {
+      "word": "the sea",
+      "say": "the sea",
+      "emoji": "🪆",
+      "img": "holidays/thesea.jpg"
+    },
+    {
+      "word": "the sun",
+      "say": "the sun",
+      "emoji": "⚽",
+      "img": "holidays/thesun.jpg"
+    },
+    {
+      "word": "lots of fun",
+      "say": "lots of fun",
+      "emoji": "🌍",
+      "img": "holidays/lotsoffun.jpg"
+    },
+    {
+      "word": "love",
+      "say": "love",
+      "emoji": "🎨",
+      "img": "holidays/love.jpg"
+    },
+    {
+      "word": "we're",
+      "say": "we're",
+      "emoji": "⭐",
+      "img": "holidays/we're.jpg"
+    },
+    {
+      "word": "holidays",
+      "say": "holidays",
+      "emoji": "⭐",
+      "img": "holidays/holidays.jpg"
+    }
+  ],
+  "book": {
+    "fox": {
+      "x": 59,
+      "y": 82,
+      "s": 100,
+      "r": -2,
+      "mx": 63,
+      "my": 40
+    },
+    "owl": {
+      "x": 38,
+      "y": 79,
+      "s": 100,
+      "r": 3,
+      "mx": 41,
+      "my": 29
+    }
+  }
+}
