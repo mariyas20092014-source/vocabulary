@@ -1,0 +1,53 @@
+{
+  "topic": "adjectives",
+  "words": [
+    {
+      "word": "long",
+      "say": "long",
+      "emoji": "🔢",
+      "img": "adjectives/long.jpg"
+    },
+    {
+      "word": "short",
+      "say": "short",
+      "emoji": "🪆",
+      "img": "adjectives/short.jpg"
+    },
+    {
+      "word": "thin",
+      "say": "thin",
+      "emoji": "⚽",
+      "img": "adjectives/thin.jpg"
+    },
+    {
+      "word": "fat",
+      "say": "fat",
+      "emoji": "🌍",
+      "img": "adjectives/fat.jpg"
+    },
+    {
+      "word": "funny",
+      "say": "funny",
+      "emoji": "🎨",
+      "img": "adjectives/funny.jpg"
+    }
+  ],
+  "book": {
+    "fox": {
+      "x": 59,
+      "y": 82,
+      "s": 100,
+      "r": -2,
+      "mx": 63,
+      "my": 40
+    },
+    "owl": {
+      "x": 38,
+      "y": 79,
+      "s": 100,
+      "r": 3,
+      "mx": 41,
+      "my": 29
+    }
+  }
+}
