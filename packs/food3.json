@@ -1,0 +1,83 @@
+{
+  "topic": "food3",
+  "words": [
+    {
+      "word": "carrots",
+      "say": "carrots",
+      "emoji": "🔢",
+      "img": "food3/carrots.jpg"
+    },
+    {
+      "word": "chicken",
+      "say": "chicken",
+      "emoji": "🪆",
+      "img": "food3/chicken.jpg"
+    },
+    {
+      "word": "meat",
+      "say": "meat",
+      "emoji": "⚽",
+      "img": "food3/meat.jpg"
+    },
+    {
+      "word": "pasta",
+      "say": "pasta",
+      "emoji": "🌍",
+      "img": "food3/pasta.jpg"
+    },
+    {
+      "word": "potatoes",
+      "say": "potatoes",
+      "emoji": "🎨",
+      "img": "food3/potatoes.jpg"
+    },
+    {
+      "word": "rice",
+      "say": "rice",
+      "emoji": "⭐",
+      "img": "food3/rice.jpg"
+    },
+    {
+      "word": "sausages",
+      "say": "sausages",
+      "emoji": "⭐",
+      "img": "food3/sausages.jpg"
+    },
+    {
+      "word": "vegetables",
+      "say": "vegetables",
+      "emoji": "⭐",
+      "img": "food3/vegetables.jpg"
+    },
+    {
+      "word": "water",
+      "say": "water",
+      "emoji": "⭐",
+      "img": "food3/water.jpg"
+    },
+    {
+      "word": "biscuits",
+      "say": "biscuits",
+      "emoji": "⭐",
+      "img": "food3/biscuits.jpg"
+    }
+  ],
+  "book": {
+    "fox": {
+      "x": 59,
+      "y": 82,
+      "s": 100,
+      "r": -2,
+      "mx": 63,
+      "my": 40
+    },
+    "owl": {
+      "x": 38,
+      "y": 79,
+      "s": 100,
+      "r": 3,
+      "mx": 41,
+      "my": 29
+    }
+  }
+}
